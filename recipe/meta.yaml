@@ -3,7 +3,7 @@
 
 package:
   name: r-ggbreak
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4bb2261df626ea2ca521b4e2ad41254c1124b01e53f65ac22bc3fc214f8320f9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
